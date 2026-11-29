@@ -1,7 +1,19 @@
 # Changelog
 
-Changes to the lerne-deutsch practice site from **11 Nov to 25 Nov 2026**.
+Changes to the lerne-deutsch practice site from **11 Nov to 29 Nov 2026**.
 Automatic "Update footer date and cache version [skip ci]" commits are left out.
+
+## 29 Nov 2026
+
+### Added
+- **Buchseiten:** the 26 Nov class (pages 66, 67, 146–149), plus pages 63 and 145 from 24 Nov.
+- **Buchseiten:** each page can show the exercises done in class (✍️ Übungen) and homework (🏠 Hausaufgabe). A homework list sits under "Letzte Stunde".
+- **Grammatik:** new sub-lesson *mich, dich, ihn* (personal pronouns in the Akkusativ, für + Akkusativ).
+- **Themen, Essen:** new part *Im Restaurant*: ordering for a group, menu prices, things on the table, paying, and "Wie war es?" with war/hatte.
+- **Tests:** new test *mich, dich, ihn*; restaurant questions in "Im Café und im Geschäft"; more war/hatte sentences; a new rule of the day.
+
+### Changed
+- **Buchseiten S. 65** links to the separable verbs lesson and test.
 
 ## 24 Nov 2026
 

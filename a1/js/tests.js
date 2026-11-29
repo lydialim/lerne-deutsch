@@ -444,6 +444,15 @@ const TESTS={
    return{prompt:`<span class="en">${x[3]}</span><span class="en">Welcher Satz ist richtig? (Which sentence is correct?)</span>`,options:shuffle([x[0],x[1],x[2]]),answer:x[0],
     explain:`<b>${x[0]}</b>${EN(x[3])}<br>${x[4]}`,sayAfter:x[0]}}},
 
+ pronakk:{enReq:true,tag:"Akkusativ · Pronomen",title:"mich, dich, ihn",en:"personal pronouns as objects and after für: me, you, him, us",kind:"choice",
+  gen(){const tab=`<br><span class="en">ich → mich · du → dich · er → ihn · sie, es, Sie stay · wir → uns · ihr → euch</span>`;
+   if(Math.random()<.7){const x=pick(PRONAKK);const full=x[0].replace(/ \((ich|du|er|sie|es|wir|ihr)\)$/,"").replace("___",x[2]);
+    return{prompt:`<span class="big" style="font-size:clamp(22px,5.5vw,34px)">${esc(x[0])}</span><span class="en">${esc(x[1])}</span>`,options:shuffle([x[2],...x[3]]),answer:x[2],
+     explain:`<b>${esc(full)}</b>${EN(esc(x[1]))}<br>${x[4]}${tab}`,sayAfter:full}}
+   const f=pick(PRONAKK_FORMS);const pool=[...new Set(PRONAKK_FORMS.map(y=>y[1]).filter(y=>y!==f[1]))];
+   return{prompt:`<span class="big">${f[0]} → ?</span><span class="en">Akkusativ (object form): ${f[2]}</span>`,options:opts4(f[1],pool),answer:f[1],
+    explain:`<b>${f[0]} → ${f[1]}</b> = ${f[2]}${tab}`,sayAfter:f[1]}}},
+
  /* ---------- du or Sie ---------- */
  dusie:{tag:"du oder Sie",title:"du oder Sie?",en:"informal or formal you: choose the word or the verb form",kind:"choice",
   gen(){if(Math.random()<.45){const x=pick(DUSIE_SIT);
@@ -497,7 +506,7 @@ const TESTS={
 /* tests page: [title, English, [test keys], tab label, tab English]. A test that is not listed here does not show up. */
 const GROUPS=[
  ["Alles","everything",["mix"]],
- ["Wörter","words: vocabulary, articles, plural",["wortschatz","wortliste","bildwoerter","artikel","ein","plural","wortart","akkusativ","possessiv"],"Wörter","words"],
+ ["Wörter","words: vocabulary, articles, plural",["wortschatz","wortliste","bildwoerter","artikel","ein","plural","wortart","akkusativ","pronakk","possessiv"],"Wörter","words"],
  ["Sätze","sentences: verbs, word order, questions",["verbform","dusie","warHatte","perfekt","modal","trenn","satzart","satzbau","verbplatz","ordnen","umstellen","fehler","luecke","wfrage","antworten","kein"],"Sätze","sentences"],
  ["Buchstaben und Zahlen","letters and numbers",["hoerBuchstabe","buchstabieren","hoerZahl","zahlWort","telefon","uhrzeit","preis"],"ABC 123","letters, nos."],
  ["Kalender","calendar",["kalender","datum","zeitpraep"],"Kalender","calendar"],
@@ -524,5 +533,6 @@ const RULES=[
  ["zum Frühstück · zu Mittag","for breakfast · at lunch","Was isst du <b>zum</b> Frühstück? · Ich esse um 12 Uhr <b>zu Mittag</b>.","What eat you for-the breakfast? · I eat at 12 (zwölf, tsvölf) o'clock at midday.","mahlzeit"],
  ["du-Form endet auf -st","du-form ends in -st","du wohn<b>st</b>, du lern<b>st</b>","you live, you learn","verbform"],
  ["Trennbar oder untrennbar?","separable or inseparable?","Ich <b>hole</b> dich <b>ab</b>. · Ich <b>besuche</b> dich.","I fetch you off. · I visit you. ab- splits off (velcro), be- stays glued.","trenn"],
+ ["für mich, für dich","für + Akkusativ","Der Salat ist für <b>mich</b>. · Ich lade <b>dich</b> ein.","The salad is for me. · I invite you. ich → mich, du → dich, er → ihn, wir → uns, ihr → euch.","pronakk"],
  ["im oder ins?","where or where to?","Ich bin <b>im</b> Kino. · Ich gehe <b>ins</b> Kino.","I am in-the cinema. · I go into-the cinema. im = wo? · ins = wohin? (das words only)","aktion"]
 ];

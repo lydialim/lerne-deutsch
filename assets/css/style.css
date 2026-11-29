@@ -1452,6 +1452,13 @@ button.gx-chip{cursor:pointer}
 .pgtag{font-size:12px;font-weight:800;border-radius:999px;padding:1px 8px;text-transform:uppercase;letter-spacing:.04em}
 .pgtag.new{background:var(--ink);color:var(--paper)}
 .pgtag.star{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.pgtag.hw{background:var(--die-bg);color:var(--die)}
+.pgex{margin:2px 0 0;font-size:15px;display:flex;flex-direction:column;gap:2px}
+.pgex .hw b{color:var(--die)}
+.pghw{margin:8px 0 4px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}
+.pghw h3{margin:0 0 4px;font-size:16px}
+.pghw ul{margin:0;padding-left:18px}
+.pghw li{margin:2px 0}
 .pgcard h3{margin:0;font-size:18px;line-height:1.25}
 .pgcard h3 .en{font-size:14px;font-weight:400}
 .pgwords{margin:0;color:var(--muted);font-size:15px}

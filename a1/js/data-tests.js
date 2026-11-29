@@ -160,6 +160,13 @@ const ANSW_EN={
 };
 
 const CAFE_EN={
+ "Für mich eine Cola, bitte.":"For me a cola, please.",
+ "Für mich nichts, danke.":"Nothing for me, thanks.",
+ "Gern. Zusammen oder getrennt?":"Sure. Together or separately?",
+ "Danke schön!":"Thank you very much!",
+ "Oh, Entschuldigung! Einen Moment.":"Oh, sorry! One moment.",
+ "Ja, natürlich.":"Yes, of course.",
+ "Sehr lecker, danke.":"Very tasty, thanks.",
  "Einen Kaffee, bitte.":"A coffee, please.",
  "Ich nehme die Suppe.":"I take the soup. (= I'll have the soup.)",
  "Nein, danke. Das ist alles.":"No, thanks. That is all.",
@@ -739,7 +746,14 @@ const CAFE=[
  ["Ich brauche eine Flasche Wasser.","I need a bottle of water.","Die Getränke sind da vorne.","Ja, ich brauche.","Eine Flasche, danke.","<b>eine Flasche</b> Wasser = a bottle of water (no 'of' in German)."],
  ["Möchtest du ein Glas Wein?","Would you like a glass of wine?","Nein danke, lieber ein Wasser.","Nein, ich möchte Glas.","Ja, ich bin Wein.","<b>lieber</b> = rather. A polite way to say no and choose something else."],
  ["Guten Appetit!","Enjoy your meal!","Danke, gleichfalls!","Danke, ich bin satt.","Guten Morgen!","<b>gleichfalls</b> = you too."],
- ["Haben Sie einen Tisch frei?","Do you have a free table?","Ja, bitte kommen Sie.","Ja, einen Tisch.","Nein, ich habe Tisch.","der Tisch → <b>einen</b> Tisch (Akkusativ)."]
+ ["Haben Sie einen Tisch frei?","Do you have a free table?","Ja, bitte kommen Sie.","Ja, einen Tisch.","Nein, ich habe Tisch.","der Tisch → <b>einen</b> Tisch (Akkusativ)."],
+ ["Und für Sie?","And for you? (the waiter asks)","Für mich eine Cola, bitte.","Für ich eine Cola, bitte.","Für mir eine Cola, bitte.","für + Akkusativ: ich → <b>mich</b>. Für <b>mich</b> eine Cola."],
+ ["Möchten Sie auch etwas essen?","Would you like something to eat too?","Für mich nichts, danke.","Für mich nicht, danke.","Ich esse nicht etwas.","<b>nichts</b> = nothing. <b>Für mich nichts, danke.</b> = Nothing for me, thanks."],
+ ["Können wir bitte zahlen?","Can we pay, please?","Gern. Zusammen oder getrennt?","Ja, Sie können.","Ich bin zahlen.","Paying: the waiter asks <b>Zusammen oder getrennt?</b> (together or separately?)"],
+ ["Machen Sie zwölf Euro, bitte.","Make it 12 (zwölf, TSVURLF) euros, please. (you round up the bill)","Danke schön!","Zwölf Euro, getrennt.","Nein, elf Euro.","You round up = tip. The waiter says <b>Danke schön!</b>"],
+ ["Entschuldigung, ich habe keine Gabel.","Excuse me, I have no fork.","Oh, Entschuldigung! Einen Moment.","Ja, die Gabel.","Ich habe keinen Gabel.","die Gabel → <b>keine</b> Gabel. The waiter says sorry: <b>Einen Moment.</b> (one moment)"],
+ ["Kann ich bitte einen Löffel haben?","Can I please have a spoon?","Ja, natürlich.","Ja, ein Löffel.","Nein, ich habe Löffel.","der Löffel → <b>einen</b> Löffel (Akkusativ)."],
+ ["Wie war das Essen?","How was the food?","Sehr lecker, danke.","Das Essen hatte gut.","Ich war Essen.","<b>war</b> = was. <b>lecker</b> = tasty."]
 ];
 
 const SHOPVERBS=[["nehme","take"],["möchte","would like"],["kaufe","buy"],["brauche","need"],["suche","am looking for"],["habe","have"]];
@@ -913,6 +927,12 @@ const WARHATTE=[
  ["Herr Müller, ___ Sie gestern im Büro?","Mr Müller, were you in the office yesterday?","waren","war","hatten","Sie → <b>waren</b>."],
  ["Früher ___ ich keine Kinder.","Before, I had no children.","hatte","war","hattest","<b>ich hatte</b> keine Kinder."],
  ["Um 8 Uhr ___ ich im Kurs.","At 8 (acht, akht) o'clock I was in class.","war","hatte","bin","<b>ich war</b> im Kurs."],
+ ["___ du ein schönes Wochenende?","Did you have a nice weekend?","Hattest","Warst","Hattet","du → <b>hattest</b>. ein Wochenende <b>haben</b>."],
+ ["Der Ausflug ___ toll!","The trip was great!","war","hatte","waren","der Ausflug → er → <b>war</b>."],
+ ["Wir ___ Hunger.","We were hungry. (lit. We had hunger)","hatten","waren","hattet","Hunger <b>haben</b> → wir <b>hatten</b> Hunger."],
+ ["Wo ___ ihr am Sonntag?","Where were you (all) on Sunday?","wart","warst","waren","ihr → <b>wart</b>."],
+ ["Der Abend ___ total lustig.","The evening was really funny.","war","hatte","wart","der Abend → er → <b>war</b>."],
+ ["Der Hund ___ Durst.","The dog was thirsty. (lit. had thirst)","hatte","war","hatten","Durst <b>haben</b> → er <b>hatte</b> Durst."],
  ["Das Essen ___ sehr lecker.","The food was very tasty.","war","hatte","waren","das Essen → es → <b>war</b>."],
  ["Wir ___ keine Fahrkarte.","We had no ticket.","hatten","waren","hattet","wir → <b>hatten</b>."],
  ["___ du schon in Deutschland?","Have you been to Germany before? (lit. Were you already in Germany?)","Warst","Hattest","War","<b>Warst du schon …?</b> = Have you ever been …?"]
@@ -1135,3 +1155,28 @@ const FREIZEIT=[
  ["Ich ___ Pizza, aber ich esse nicht gern Fisch.","I like pizza, but I don't like eating fish.","mag",["mage","magst"],"mögen + thing: ich <b>mag</b> (no ending, like a modal verb)."],
  ["Ich wandere ___ gern.","I don't like hiking.","nicht",["kein","keine"],"Verb + <b>nicht gern</b> = don't like doing."]
 ];
+
+/* Personal pronouns in the Akkusativ (Kursbuch S. 66, Arbeitsbuch S. 147): [sentence with ___, English, right, [wrong, wrong], note] */
+const PRONAKK=[
+ ["Der Salat ist für ___. (ich)","The salad is for me.","mich",["ich","mir"],"für + Akkusativ: ich → <b>mich</b>."],
+ ["Ich lade ___ ein. (du)","I invite you. (= It's my treat.)","dich",["du","dir"],"du → <b>dich</b>. ein|laden splits: lade … ein."],
+ ["Der Kellner? Ich sehe ___ nicht.","The waiter? I don't see him.","ihn",["er","sie"],"der Kellner = er → <b>ihn</b> (der → den, er → ihn: both get an n)."],
+ ["Besuchst du ___ am Abend? (wir)","Are you visiting us this evening?","uns",["wir","euch"],"wir → <b>uns</b>."],
+ ["Meine Schwester? Ich hole ___ mit dem Auto ab.","My sister? I'm picking her up by car.","sie",["ihn","ihr"],"die Schwester = sie → <b>sie</b> (no change)."],
+ ["Ich kann ___ nicht sehen. (ihr)","I can't see you (all).","euch",["ihr","uns"],"ihr → <b>euch</b>."],
+ ["Die Pommes sind für ___. (ihr)","The fries are for you (all).","euch",["ihr","dich"],"für + Akkusativ: ihr → <b>euch</b>."],
+ ["Ruf ___ an! (ich)","Call me!","mich",["ich","dich"],"an|rufen + Akkusativ: ich → <b>mich</b>."],
+ ["Ich koche für ___. (du)","I'm cooking for you.","dich",["du","dir"],"für + Akkusativ: du → <b>dich</b>."],
+ ["Peter? Wir laden ___ zum Essen ein.","Peter? We're inviting him to dinner.","ihn",["er","sein"],"Peter = er → <b>ihn</b>."],
+ ["Marie und Tobi? Er trifft ___ am Abend.","Marie and Tobi? He's meeting them this evening.","sie",["ihn","euch"],"Marie und Tobi = sie (plural) → <b>sie</b> (no change)."],
+ ["Und für ___, Frau Weber?","And for you, Ms Weber?","Sie",["sie","Ihr"],"Formal you: Sie → <b>Sie</b> (no change, capital S)."],
+ ["Das Buch? Ich kaufe ___.","The book? I'm buying it.","es",["ihn","sie"],"das Buch = es → <b>es</b> (no change)."],
+ ["Der Kuchen? Ich esse ___.","The cake? I'm eating it.","ihn",["es","er"],"der Kuchen = er → <b>ihn</b>. A der-thing is also ihn (it)."],
+ ["Die Suppe ist für ___. (er)","The soup is for him.","ihn",["er","sie"],"für + Akkusativ: er → <b>ihn</b>."],
+ ["Kannst du ___ abholen? (wir)","Can you pick us up?","uns",["wir","unser"],"wir → <b>uns</b>. Modal verb: abholen stays in one piece at the end."],
+ ["Ich liebe ___. (du)","I love you.","dich",["du","dein"],"lieben + Akkusativ: du → <b>dich</b>."],
+ ["Rufen Sie ___ bitte an! (wir)","Please call us!","uns",["wir","Sie"],"wir → <b>uns</b>."]
+];
+/* Nominativ → Akkusativ for the form drill */
+const PRONAKK_FORMS=[["ich","mich","me"],["du","dich","you"],["er","ihn","him"],["sie","sie","her"],["es","es","it"],["wir","uns","us"],["ihr","euch","you (group)"],["Sie","Sie","you (formal)"]];
+
